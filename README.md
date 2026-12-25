@@ -42,7 +42,7 @@ CSV -> data quality checks -> star schema in SQLite -> SQL analysis -> statistic
 | team ranking, running total, moving average, LAG, ROW_NUMBER, pivot | `sql/queries.sql` |
 | Validation, permutation test, Excel export with chart | `analysis.py` |
 | Unit tests | `tests/test_analysis.py` |
-| Dashboard image | `dashboard.py` |
+| Dashboard image | `dashboard.py`, `style.py` |
 
 `generate_data.py` recreates the synthetic data (optional).
 
